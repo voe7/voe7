@@ -28,18 +28,6 @@
       <code><img height="26" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" alt="Node.js"></code>
     </td>
     </td>
-    <td align="center">
-      <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="55" height="55" alt="Docker" />
-    </td>
-    <td align="center">
-      <img src="https://techstack-generator.vercel.app/nginx-icon.svg" width="55" height="55" alt="Nginx" />
-    </td>
-    <td align="center">
-      <img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="55" height="55" alt="MySQL" />
-    </td>
-    <td align="center">
-      <img src="https://techstack-generator.vercel.app/github-icon.svg" width="55" height="55" alt="GitHub" />
-    </td>
   </tr>
 </table>
 
